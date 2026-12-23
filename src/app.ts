@@ -1,24 +1,24 @@
-const cookAsync = (food: string): Promise<string> => {
+
+
+const cookRice = (rice: string): Promise<string> => {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
-      if (food === "") {
-        reject(new Error("No food provided"));
-      }
-      resolve(`Cooked ${food}`);
-    }, 2000);
+      resolve(`Cooked ${rice}`);
+    }, 1000);
   });
 };
 
-cookAsync("Pizza")
-  .then((result) => {
-    console.log(result);
-    return cookAsync("Pasta");
-  })
-  .then((result) => {
-    console.log(result);
-   
-  })
+const cook = async () => {
+  const rice = await cookRice("Rice");
+  console.log(rice);
+
+  const beef = await cookRice("Beef");
+  console.log(beef);
+
+  const vegetables = await cookRice("Vegetables");
+  console.log(vegetables);
+
   
-  .catch((error) => {
-    console.error(error.message);
-  });
+}  
+
+cook();
