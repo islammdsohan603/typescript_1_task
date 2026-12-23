@@ -1,2 +1,1 @@
-const name: string = "John Doe";
-console.log(name)
+console.log("sohan islam");
