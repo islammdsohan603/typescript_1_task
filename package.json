@@ -2,5 +2,8 @@
   "devDependencies": {
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "node": "^27.0.0-alpha.0.1.0"
   }
 }
